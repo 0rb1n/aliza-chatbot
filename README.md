@@ -14,14 +14,14 @@ A modern, interactive AI chatbot named Aliza built with Node.js and Express.
 ## Project Structure
 
 ```
-aliza/
+aliza-chatbot/
 ├── public/
 │   ├── index.html      # Frontend HTML
 │   ├── style.css       # Styling
 │   └── script.js       # Frontend JavaScript
 ├── server.js           # Express server
 ├── package.json        # Project dependencies
-├── .env                # Environment variables
+├── .env.example        # Environment variables template
 └── README.md           # This file
 ```
 
@@ -34,7 +34,7 @@ aliza/
 
 1. Navigate to the project directory:
 ```bash
-cd aliza
+cd aliza-chatbot
 ```
 
 2. Install dependencies:
@@ -43,8 +43,12 @@ npm install
 ```
 
 3. (Optional) Set up OpenAI API key:
+   - Copy the example env file:
+   ```bash
+   cp .env.example .env
+   ```
    - Get your API key from [OpenAI](https://platform.openai.com/)
-   - Open `.env` file and replace `your_api_key_here` with your actual key:
+   - Open `.env` and replace the placeholder with your actual key:
    ```
    OPENAI_API_KEY=sk-your-actual-key-here
    ```
@@ -66,7 +70,7 @@ The chatbot will be available at `http://localhost:3000`
 
 ## Configuration
 
-Edit the `.env` file to customize:
+Edit the `.env` file (created from `.env.example`) to customize:
 - `OPENAI_API_KEY` - Your OpenAI API key
 - `PORT` - Server port (default: 3000)
 - `NODE_ENV` - Environment (development/production)
@@ -133,8 +137,4 @@ MIT
 
 ## Author
 
-Created for an AI chatbot project
-
----
-
-**Need Help?** Feel free to modify the code and add more features to make Aliza even smarter!
+[Aryan Gupta](https://github.com/0rb1n)
